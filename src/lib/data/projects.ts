@@ -70,7 +70,7 @@ export const projects: readonly Project[] = [
         pt: 'Logo do portfólio de Nathan Minozzo',
       },
     },
-    live: 'https://nozzo-studio.vercel.app',
+    live: 'https://nozzostudio.com',
   },
 ];
 
