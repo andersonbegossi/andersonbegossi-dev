@@ -59,7 +59,7 @@ describe('Portuguese Projects screen', () => {
     expect(within(site).queryByRole('link', { name: /Demo/ })).not.toBeInTheDocument();
 
     const live = within(nathan).getByRole('link', { name: /Demo/ });
-    expect(live).toHaveAttribute('href', 'https://nozzo-studio.vercel.app');
+    expect(live).toHaveAttribute('href', 'https://nozzostudio.com');
     expect(within(nathan).queryByRole('link', { name: /GitHub/ })).not.toBeInTheDocument();
     expect(within(main).getAllByRole('link', { name: /Demo/ })).toEqual([live]);
 
